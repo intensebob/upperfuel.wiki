@@ -1,2 +1,0 @@
-[Connections Game](https://connectionsgame.io/) is a puzzle-based game in which players must identify groups of objects that share a common quality or classification.
-The objective of the game is to discover these connections while making no more than four errors. The categories may be related to specific topics, such as fish, fire-related terms, etc., and they may be simple or difficult.
